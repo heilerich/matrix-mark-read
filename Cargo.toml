@@ -1,0 +1,11 @@
+[package]
+name = "matrix-mark-read"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+matrix-sdk = { version = "0.18", default-features = false }
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
+clap = { version = "4", features = ["derive"] }
+rpassword = "7"
+anyhow = "1"
